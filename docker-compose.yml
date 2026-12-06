@@ -1,0 +1,47 @@
+# MAMA-AI full stack:  cp .env.example .env && docker compose up -d --build
+# Web UI: http://localhost:8080   API docs: http://localhost:8080/docs
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: mama_ai
+      POSTGRES_USER: mama
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set in .env}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U mama -d mama_ai"], interval: 5s, retries: 10}
+    restart: unless-stopped
+
+  minio:
+    image: minio/minio:RELEASE.2024-10-13T13-34-11Z
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${S3_ACCESS_KEY:?set in .env}
+      MINIO_ROOT_PASSWORD: ${S3_SECRET_KEY:?set in .env}
+    volumes: [miniodata:/data]
+    restart: unless-stopped
+
+  api:
+    build: {context: ., dockerfile: backend/Dockerfile, args: {WITH_TORCH: "${WITH_TORCH:-false}"}}
+    environment:
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      DATABASE_URL: postgresql+psycopg://mama:${POSTGRES_PASSWORD}@db:5432/mama_ai
+      SECRET_KEY: ${SECRET_KEY:?set in .env}
+      STORAGE_BACKEND: s3
+      S3_ENDPOINT: http://minio:9000
+      S3_BUCKET: mama-ai-scans
+      S3_ACCESS_KEY: ${S3_ACCESS_KEY}
+      S3_SECRET_KEY: ${S3_SECRET_KEY}
+      MODEL_DIR: ${MODEL_DIR:-}
+      SEED_DEMO_DATA: ${SEED_DEMO_DATA:-true}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080}
+    volumes: ["./ai_models/artifacts:/models:ro"]
+    depends_on: {db: {condition: service_healthy}, minio: {condition: service_started}}
+    restart: unless-stopped
+
+  web:
+    build: {context: ., dockerfile: web/Dockerfile}
+    ports: ["8080:8080"]
+    depends_on: [api]
+    restart: unless-stopped
+
+volumes: {pgdata: {}, miniodata: {}}

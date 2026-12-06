@@ -1,0 +1,12 @@
+classDiagram
+  class MamaAIEngine { mode; version; analyse() }
+  class StandardizedImage { image; sector_mask; quality; steps }
+  class PlacentaUNet { forward() }
+  class GatedFusionNet { image_encoder; tab_encoder; gate; forward() }
+  class CalibratedTabularModel { fit(); predict_proba(); contributions() }
+  class ReferenceModel { predict() }
+  MamaAIEngine --> StandardizedImage
+  MamaAIEngine --> PlacentaUNet
+  MamaAIEngine --> GatedFusionNet
+  MamaAIEngine --> CalibratedTabularModel
+  MamaAIEngine --> ReferenceModel

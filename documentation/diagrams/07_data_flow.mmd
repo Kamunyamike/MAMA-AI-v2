@@ -1,0 +1,13 @@
+flowchart LR
+  CHP([CHP]) -->|consent, ANC data| APP[Field client]
+  PROBE[[Handheld probe]] -->|B-mode frames| APP
+  APP -->|HTTPS: visit JSON, PNG/DICOM| API[FastAPI]
+  API -->|metadata| DB[(PostgreSQL)]
+  API -->|image bytes| OBJ[(Object store)]
+  API -->|image + clinical dict| ENG[AI engine]
+  ENG -->|risk, biomarkers, flags| API
+  API -->|result + advice| APP
+  API -->|referral| CLIN([Clinician dashboard])
+  CLIN -->|review label| DB
+  DB -->|de-identified export| RES([Researcher])
+  API -->|every action| AUD[(Audit chain)]

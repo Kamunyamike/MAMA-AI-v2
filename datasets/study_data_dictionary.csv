@@ -1,0 +1,26 @@
+variable,type,unit_or_levels,source,required,notes
+scan_id,string,,system,yes,UUID
+image_path,string,relative path,system,yes,PNG or DICOM frame
+site,string,facility MFL code,system,yes,for site hold-out
+maternal_age,float,years,ANC card,yes,
+gravidity,int,count incl. current,ANC card,yes,
+gestational_age_weeks,float,weeks,LMP/early scan,yes,
+fundal_height_cm,float,cm,measured,no,
+hemoglobin_g_dl,float,g/dL,point-of-care meter,yes,
+malaria_rdt,category,positive|negative|not_done,RDT,yes,
+fever_last_7d,bool,,history,yes,
+iptp_doses,int,count,ANC card,yes,
+itn_use,bool,slept under ITN last night,history,yes,
+hiv_status,category,positive|negative|unknown,ANC card,yes,
+muac_cm,float,cm,measured,no,
+systolic_bp,int,mmHg,measured,no,
+diastolic_bp,int,mmHg,measured,no,
+endemicity,category,low|moderate|high,county stratification,yes,
+previous_adverse_outcome,bool,,history,no,stillbirth or LBW
+operator_type,category,chp|sonographer,system,yes,
+device_model,string,,system,yes,
+depth_cm,float,cm,device,yes,
+placental_malaria,int,0|1,delivery histology,outcome,active/chronic/past = 1
+pm_histology_class,category,none|active|chronic|past,histology,outcome,Rogerson classification
+placental_pcr,category,positive|negative,PCR,secondary outcome,
+birthweight_g,int,g,delivery,secondary outcome,

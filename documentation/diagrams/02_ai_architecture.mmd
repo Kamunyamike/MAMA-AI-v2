@@ -1,0 +1,8 @@
+flowchart LR
+  F[Standardised frame] --> UN[Placenta U-Net] --> ROI[ROI crop] --> ENC[Image encoder EfficientNet-B0]
+  UN --> BIO[Biomarkers: thickness z, heterogeneity, calcification, lesions]
+  ANC[ANC record] --> FV[Feature vector 22 clinical + 5 image]
+  BIO --> FV --> TAB[Tabular encoder MLP / LightGBM]
+  ENC --> G{{Gate g = sigma(W[h_img;h_tab;q]) * q}}
+  TAB --> G --> H[Risk head] --> RF[Red-flag rules] --> REC[Recommendation]
+  ANC --> RF

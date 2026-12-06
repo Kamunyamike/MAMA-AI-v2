@@ -1,0 +1,10 @@
+flowchart TB
+  CHW((CHW)) --> UC1[Register mother with consent]
+  CHW --> UC2[Record ANC visit]
+  CHW --> UC3[Scan + upload]
+  CHW --> UC4[View result, create referral]
+  CLIN((Clinician)) --> UC5[Review AI result]
+  CLIN --> UC6[Update referral status]
+  ADM((Admin)) --> UC7[Manage users, models]
+  ADM --> UC8[Verify audit chain]
+  RES((Researcher)) --> UC9[De-identified export]

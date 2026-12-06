@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* MAMA-AI design tokens ("lake" palette): deep Lake Victoria blue-green, papyrus-tinted neutrals,
+   ochre reserved for in-progress states. Stored as RGB triplets so Tailwind can apply alpha. */
+:root {
+  --ink: 20 33 40; --ink-2: 61 80 88; --ink-3: 107 127 135;
+  --bg: 243 246 245; --surface: 255 255 255; --surface-2: 233 239 238; --line: 211 222 220;
+  --accent: 14 107 112; --accent-soft: 215 236 234; --accent-ink: 255 255 255; --ochre: 183 121 31;
+  --ok: 47 125 79; --ok-soft: 220 239 226; --warn: 168 102 11; --warn-soft: 248 234 210; --crit: 179 38 30; --crit-soft: 247 220 217;
+  --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "IBM Plex Sans Condensed", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: 227 236 234; --ink-2: 178 195 193; --ink-3: 131 153 160;
+    --bg: 15 23 25; --surface: 21 33 37; --surface-2: 27 42 47; --line: 42 59 64;
+    --accent: 79 179 176; --accent-soft: 23 58 60; --accent-ink: 6 32 34; --ochre: 224 164 74;
+    --ok: 108 197 143; --ok-soft: 23 51 38; --warn: 230 169 76; --warn-soft: 58 43 18; --crit: 240 129 120; --crit-soft: 61 26 24;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --ink: 227 236 234; --ink-2: 178 195 193; --ink-3: 131 153 160;
+  --bg: 15 23 25; --surface: 21 33 37; --surface-2: 27 42 47; --line: 42 59 64;
+  --accent: 79 179 176; --accent-soft: 23 58 60; --accent-ink: 6 32 34; --ochre: 224 164 74;
+  --ok: 108 197 143; --ok-soft: 23 51 38; --warn: 230 169 76; --warn-soft: 58 43 18; --crit: 240 129 120; --crit-soft: 61 26 24;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body { background: rgb(var(--bg)); color: rgb(var(--ink)); font-family: var(--font-body); font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; letter-spacing: -0.005em; line-height: 1.15; }
+:focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 2px; border-radius: 4px; }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.chart text { fill: rgb(var(--ink-3)); font: 11px var(--font-mono); }
+.chart .grid line { stroke: rgb(var(--line)); }
+input, select, textarea { background: rgb(var(--surface)); border: 1px solid rgb(var(--line)); border-radius: 8px; padding: 7px 10px; font-size: 14px; color: rgb(var(--ink)); min-width: 0; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: rgb(var(--accent)); box-shadow: 0 0 0 3px rgb(var(--accent-soft)); }
+input[type="checkbox"], input[type="range"] { padding: 0; }
+input[type="range"] { accent-color: #4fb3b0; border: 0; background: transparent; box-shadow: none; }
+dialog::backdrop { background: rgb(10 18 20 / .45); }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

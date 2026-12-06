@@ -1,0 +1,27 @@
+name: deploy
+# Manual promotion only. Staging first; production requires the protected 'production' environment (reviewer approval).
+on:
+  workflow_dispatch:
+    inputs:
+      environment: {type: choice, options: [staging, production], default: staging}
+      image_tag: {description: "Git SHA built by ci.yml", required: true}
+permissions: {contents: read, id-token: write}
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/setup-kubectl@v4
+      - name: Configure cluster credentials (OIDC; set in the environment's secrets)
+        run: echo "${{ secrets.KUBECONFIG_B64 }}" | base64 -d > $RUNNER_TEMP/kubeconfig
+      - name: Migrate database
+        env: {KUBECONFIG: "${{ runner.temp }}/kubeconfig"}
+        run: kubectl -n mama-ai run migrate-${{ github.run_id }} --rm -i --restart=Never --image=ghcr.io/${{ github.repository }}/api:${{ inputs.image_tag }} --env-from=secret/mama-ai-secrets -- alembic upgrade head
+      - name: Roll out
+        env: {KUBECONFIG: "${{ runner.temp }}/kubeconfig"}
+        run: |
+          kubectl -n mama-ai set image deploy/mama-ai-api api=ghcr.io/${{ github.repository }}/api:${{ inputs.image_tag }}
+          kubectl -n mama-ai set image deploy/mama-ai-web web=ghcr.io/${{ github.repository }}/web:${{ inputs.image_tag }}
+          kubectl -n mama-ai rollout status deploy/mama-ai-api --timeout=300s
+          kubectl -n mama-ai rollout status deploy/mama-ai-web --timeout=300s

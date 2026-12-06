@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+*.db
+storage/
+datasets/raw/
+datasets/processed/
+.pytest_cache/
+node_modules/
+web/artifact-out/
+web/out/
+web/.next/
+web/node_modules/
+web/test-results/
+web/*.tsbuildinfo
+ai_models/catboost_info/

@@ -1,0 +1,72 @@
+{
+  "name": "mama-ai-reference",
+  "version": "0.1.0-reference",
+  "status": "ILLUSTRATIVE - coefficients are literature-informed directions of effect, NOT fitted to patient data. For simulation and software testing only.",
+  "risk_thresholds": {
+    "moderate": 0.2,
+    "high": 0.5
+  },
+  "clinical": {
+    "intercept": -3.1,
+    "coefficients": {
+      "primigravida": 0.85,
+      "age_under_20": 0.55,
+      "malaria_rdt_positive": 1.65,
+      "fever_last_7d": 0.45,
+      "iptp_doses": -0.38,
+      "itn_use": -0.45,
+      "hiv_positive": 0.6,
+      "hb_deficit": 0.22,
+      "high_endemicity": 0.7,
+      "moderate_endemicity": 0.3,
+      "muac_low": 0.35,
+      "sfh_lag_cm": 0.12
+    },
+    "notes": {
+      "hb_deficit": "max(0, 11 - Hb g/dL)",
+      "sfh_lag_cm": "max(0, (GA weeks - fundal height cm) - 2)",
+      "muac_low": "MUAC < 23 cm",
+      "iptp_doses": "capped at 3"
+    }
+  },
+  "image": {
+    "coefficients": {
+      "thickness_z": 0.55,
+      "heterogeneity_z": 0.45,
+      "calcification_z": 0.3,
+      "lesion_z": 0.2
+    },
+    "reference_ranges": {
+      "thickness_mm": {
+        "note": "expected ~ GA weeks in mm",
+        "sd_mm": 6.0
+      },
+      "heterogeneity": {
+        "mean": 0.168,
+        "sd": 0.02
+      },
+      "calcification_fraction": {
+        "mean": 0.0126,
+        "sd": 0.008
+      },
+      "lesion_fraction": {
+        "mean": 0.061,
+        "sd": 0.025
+      }
+    },
+    "calibration_note": "Reference ranges measured on normal cases of the synthetic generator after standardisation + classical segmentation (n=300, seed 7). Replace with population norms from the study cohort."
+  },
+  "fusion": {
+    "w_clinical": 1.0,
+    "w_image": 1.0,
+    "quality_floor": 0.45,
+    "note": "logit = clinical_logit + q * image_logit, q = image quality in [0,1]; image term dropped if q < quality_floor"
+  },
+  "red_flags": {
+    "severe_anaemia_hb": 7.0,
+    "severe_hypertension_sbp": 160,
+    "severe_hypertension_dbp": 110,
+    "hypertension_sbp": 140,
+    "hypertension_dbp": 90
+  }
+}

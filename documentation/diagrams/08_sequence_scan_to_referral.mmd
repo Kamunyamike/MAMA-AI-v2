@@ -1,0 +1,18 @@
+sequenceDiagram
+  actor CHP
+  participant App as Field client
+  participant API as FastAPI
+  participant Store as Object store
+  participant Eng as AI engine
+  actor Clin as Clinician
+  CHP->>App: register (consent) + ANC measurements
+  App->>API: POST /patients, POST /patients/{id}/visits
+  CHP->>App: guided sweep, capture best frame
+  App->>API: POST /visits/{id}/scans
+  API->>Store: put(sha256 key)
+  App->>API: POST /visits/{id}/analyses
+  API->>Eng: analyse(image, clinical)
+  Eng-->>API: probability, category, biomarkers, flags
+  API-->>App: result + recommendation
+  App->>API: POST /referrals
+  Clin->>API: PATCH /referrals/{id}, POST /analyses/{id}/review

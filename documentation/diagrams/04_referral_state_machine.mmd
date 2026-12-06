@@ -1,0 +1,9 @@
+stateDiagram-v2
+  [*] --> pending: CHW creates referral
+  pending --> acknowledged: receiving clinician
+  acknowledged --> in_transit
+  in_transit --> arrived
+  arrived --> completed: outcome notes
+  pending --> cancelled
+  acknowledged --> cancelled
+  completed --> [*]

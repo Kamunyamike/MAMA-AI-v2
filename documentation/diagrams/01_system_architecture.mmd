@@ -1,0 +1,12 @@
+flowchart LR
+  subgraph Field["Field (offline-capable)"]
+    P[Handheld probe] --> S[Standardisation + quality gate] --> C[Field client: consent, ANC, offline queue]
+  end
+  subgraph Server["County / KEMRI server"]
+    U[Upload + object storage] --> E[AI engine: U-Net ROI, biomarkers, encoder + LightGBM, gated fusion]
+    E --> R[Risk layer: calibration, red-flag overrides]
+    R --> DB[(PostgreSQL + audit chain)]
+  end
+  C -->|HTTPS frame + visit| U
+  R --> CHW[CHW dashboard]
+  R --> CL[Clinician dashboard]

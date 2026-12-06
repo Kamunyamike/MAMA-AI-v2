@@ -1,0 +1,758 @@
+[
+ {
+  "clinical": {
+   "maternal_age": 17,
+   "gravidity": 1,
+   "gestational_age_weeks": 29,
+   "hemoglobin_g_dl": 8.6,
+   "malaria_rdt": "positive",
+   "fever_last_7d": false,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "negative",
+   "muac_cm": 22.1,
+   "systolic_bp": 112,
+   "diastolic_bp": 70,
+   "endemicity": "high",
+   "fundal_height_cm": 24
+  },
+  "biomarkers": null,
+  "quality": 0.3,
+  "probability": 0.8685273236150377,
+  "clinical_probability": 0.8685273236150377,
+  "image_used": false,
+  "category": "high",
+  "flags": [
+   "ANAEMIA",
+   "MALARIA_RDT_POSITIVE",
+   "SFH_LAG"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 17,
+   "gravidity": 1,
+   "gestational_age_weeks": 29,
+   "hemoglobin_g_dl": 8.6,
+   "malaria_rdt": "positive",
+   "fever_last_7d": false,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "negative",
+   "muac_cm": 22.1,
+   "systolic_bp": 112,
+   "diastolic_bp": 70,
+   "endemicity": "high",
+   "fundal_height_cm": 24
+  },
+  "biomarkers": null,
+  "quality": 0.8,
+  "probability": 0.8685273236150377,
+  "clinical_probability": 0.8685273236150377,
+  "image_used": false,
+  "category": "high",
+  "flags": [
+   "ANAEMIA",
+   "MALARIA_RDT_POSITIVE",
+   "SFH_LAG"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 17,
+   "gravidity": 1,
+   "gestational_age_weeks": 29,
+   "hemoglobin_g_dl": 8.6,
+   "malaria_rdt": "positive",
+   "fever_last_7d": false,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "negative",
+   "muac_cm": 22.1,
+   "systolic_bp": 112,
+   "diastolic_bp": 70,
+   "endemicity": "high",
+   "fundal_height_cm": 24
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": 1.8,
+   "heterogeneity_z": 2.2,
+   "calcification_z": 0.5,
+   "lesion_z": 1.0
+  },
+  "quality": 0.3,
+  "probability": 0.8685273236150377,
+  "clinical_probability": 0.8685273236150377,
+  "image_used": false,
+  "category": "high",
+  "flags": [
+   "ANAEMIA",
+   "MALARIA_RDT_POSITIVE",
+   "SFH_LAG"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 17,
+   "gravidity": 1,
+   "gestational_age_weeks": 29,
+   "hemoglobin_g_dl": 8.6,
+   "malaria_rdt": "positive",
+   "fever_last_7d": false,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "negative",
+   "muac_cm": 22.1,
+   "systolic_bp": 112,
+   "diastolic_bp": 70,
+   "endemicity": "high",
+   "fundal_height_cm": 24
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": 1.8,
+   "heterogeneity_z": 2.2,
+   "calcification_z": 0.5,
+   "lesion_z": 1.0
+  },
+  "quality": 0.8,
+  "probability": 0.9770674861011217,
+  "clinical_probability": 0.8685273236150377,
+  "image_used": true,
+  "category": "high",
+  "flags": [
+   "ANAEMIA",
+   "MALARIA_RDT_POSITIVE",
+   "SFH_LAG"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 17,
+   "gravidity": 1,
+   "gestational_age_weeks": 29,
+   "hemoglobin_g_dl": 8.6,
+   "malaria_rdt": "positive",
+   "fever_last_7d": false,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "negative",
+   "muac_cm": 22.1,
+   "systolic_bp": 112,
+   "diastolic_bp": 70,
+   "endemicity": "high",
+   "fundal_height_cm": 24
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": -0.5,
+   "heterogeneity_z": 0.1,
+   "calcification_z": -1,
+   "lesion_z": 0.2
+  },
+  "quality": 0.3,
+  "probability": 0.8685273236150377,
+  "clinical_probability": 0.8685273236150377,
+  "image_used": false,
+  "category": "high",
+  "flags": [
+   "ANAEMIA",
+   "MALARIA_RDT_POSITIVE",
+   "SFH_LAG"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 17,
+   "gravidity": 1,
+   "gestational_age_weeks": 29,
+   "hemoglobin_g_dl": 8.6,
+   "malaria_rdt": "positive",
+   "fever_last_7d": false,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "negative",
+   "muac_cm": 22.1,
+   "systolic_bp": 112,
+   "diastolic_bp": 70,
+   "endemicity": "high",
+   "fundal_height_cm": 24
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": -0.5,
+   "heterogeneity_z": 0.1,
+   "calcification_z": -1,
+   "lesion_z": 0.2
+  },
+  "quality": 0.8,
+  "probability": 0.816977132377222,
+  "clinical_probability": 0.8685273236150377,
+  "image_used": true,
+  "category": "high",
+  "flags": [
+   "ANAEMIA",
+   "MALARIA_RDT_POSITIVE",
+   "SFH_LAG"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 28,
+   "gravidity": 3,
+   "gestational_age_weeks": 26,
+   "hemoglobin_g_dl": 12.1,
+   "malaria_rdt": "negative",
+   "fever_last_7d": false,
+   "iptp_doses": 2,
+   "itn_use": true,
+   "hiv_status": "negative",
+   "muac_cm": 25.8,
+   "systolic_bp": 116,
+   "diastolic_bp": 74,
+   "endemicity": "moderate",
+   "fundal_height_cm": 26
+  },
+  "biomarkers": null,
+  "quality": 0.3,
+  "probability": 0.0178104316405254,
+  "clinical_probability": 0.0178104316405254,
+  "image_used": false,
+  "category": "low",
+  "flags": []
+ },
+ {
+  "clinical": {
+   "maternal_age": 28,
+   "gravidity": 3,
+   "gestational_age_weeks": 26,
+   "hemoglobin_g_dl": 12.1,
+   "malaria_rdt": "negative",
+   "fever_last_7d": false,
+   "iptp_doses": 2,
+   "itn_use": true,
+   "hiv_status": "negative",
+   "muac_cm": 25.8,
+   "systolic_bp": 116,
+   "diastolic_bp": 74,
+   "endemicity": "moderate",
+   "fundal_height_cm": 26
+  },
+  "biomarkers": null,
+  "quality": 0.8,
+  "probability": 0.0178104316405254,
+  "clinical_probability": 0.0178104316405254,
+  "image_used": false,
+  "category": "low",
+  "flags": []
+ },
+ {
+  "clinical": {
+   "maternal_age": 28,
+   "gravidity": 3,
+   "gestational_age_weeks": 26,
+   "hemoglobin_g_dl": 12.1,
+   "malaria_rdt": "negative",
+   "fever_last_7d": false,
+   "iptp_doses": 2,
+   "itn_use": true,
+   "hiv_status": "negative",
+   "muac_cm": 25.8,
+   "systolic_bp": 116,
+   "diastolic_bp": 74,
+   "endemicity": "moderate",
+   "fundal_height_cm": 26
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": 1.8,
+   "heterogeneity_z": 2.2,
+   "calcification_z": 0.5,
+   "lesion_z": 1.0
+  },
+  "quality": 0.3,
+  "probability": 0.0178104316405254,
+  "clinical_probability": 0.0178104316405254,
+  "image_used": false,
+  "category": "low",
+  "flags": []
+ },
+ {
+  "clinical": {
+   "maternal_age": 28,
+   "gravidity": 3,
+   "gestational_age_weeks": 26,
+   "hemoglobin_g_dl": 12.1,
+   "malaria_rdt": "negative",
+   "fever_last_7d": false,
+   "iptp_doses": 2,
+   "itn_use": true,
+   "hiv_status": "negative",
+   "muac_cm": 25.8,
+   "systolic_bp": 116,
+   "diastolic_bp": 74,
+   "endemicity": "moderate",
+   "fundal_height_cm": 26
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": 1.8,
+   "heterogeneity_z": 2.2,
+   "calcification_z": 0.5,
+   "lesion_z": 1.0
+  },
+  "quality": 0.8,
+  "probability": 0.10470560001282891,
+  "clinical_probability": 0.0178104316405254,
+  "image_used": true,
+  "category": "low",
+  "flags": []
+ },
+ {
+  "clinical": {
+   "maternal_age": 28,
+   "gravidity": 3,
+   "gestational_age_weeks": 26,
+   "hemoglobin_g_dl": 12.1,
+   "malaria_rdt": "negative",
+   "fever_last_7d": false,
+   "iptp_doses": 2,
+   "itn_use": true,
+   "hiv_status": "negative",
+   "muac_cm": 25.8,
+   "systolic_bp": 116,
+   "diastolic_bp": 74,
+   "endemicity": "moderate",
+   "fundal_height_cm": 26
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": -0.5,
+   "heterogeneity_z": 0.1,
+   "calcification_z": -1,
+   "lesion_z": 0.2
+  },
+  "quality": 0.3,
+  "probability": 0.0178104316405254,
+  "clinical_probability": 0.0178104316405254,
+  "image_used": false,
+  "category": "low",
+  "flags": []
+ },
+ {
+  "clinical": {
+   "maternal_age": 28,
+   "gravidity": 3,
+   "gestational_age_weeks": 26,
+   "hemoglobin_g_dl": 12.1,
+   "malaria_rdt": "negative",
+   "fever_last_7d": false,
+   "iptp_doses": 2,
+   "itn_use": true,
+   "hiv_status": "negative",
+   "muac_cm": 25.8,
+   "systolic_bp": 116,
+   "diastolic_bp": 74,
+   "endemicity": "moderate",
+   "fundal_height_cm": 26
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": -0.5,
+   "heterogeneity_z": 0.1,
+   "calcification_z": -1,
+   "lesion_z": 0.2
+  },
+  "quality": 0.8,
+  "probability": 0.012104495678768678,
+  "clinical_probability": 0.0178104316405254,
+  "image_used": true,
+  "category": "low",
+  "flags": []
+ },
+ {
+  "clinical": {
+   "maternal_age": 19,
+   "gravidity": 1,
+   "gestational_age_weeks": 22,
+   "hemoglobin_g_dl": 6.7,
+   "malaria_rdt": "positive",
+   "fever_last_7d": true,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "unknown",
+   "muac_cm": 21.4,
+   "systolic_bp": 165,
+   "diastolic_bp": 112,
+   "endemicity": "high",
+   "fundal_height_cm": 19
+  },
+  "biomarkers": null,
+  "quality": 0.3,
+  "probability": 0.9252558952619488,
+  "clinical_probability": 0.9252558952619488,
+  "image_used": false,
+  "category": "high",
+  "flags": [
+   "MALARIA_RDT_POSITIVE",
+   "SEVERE_ANAEMIA",
+   "SEVERE_HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 19,
+   "gravidity": 1,
+   "gestational_age_weeks": 22,
+   "hemoglobin_g_dl": 6.7,
+   "malaria_rdt": "positive",
+   "fever_last_7d": true,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "unknown",
+   "muac_cm": 21.4,
+   "systolic_bp": 165,
+   "diastolic_bp": 112,
+   "endemicity": "high",
+   "fundal_height_cm": 19
+  },
+  "biomarkers": null,
+  "quality": 0.8,
+  "probability": 0.9252558952619488,
+  "clinical_probability": 0.9252558952619488,
+  "image_used": false,
+  "category": "high",
+  "flags": [
+   "MALARIA_RDT_POSITIVE",
+   "SEVERE_ANAEMIA",
+   "SEVERE_HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 19,
+   "gravidity": 1,
+   "gestational_age_weeks": 22,
+   "hemoglobin_g_dl": 6.7,
+   "malaria_rdt": "positive",
+   "fever_last_7d": true,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "unknown",
+   "muac_cm": 21.4,
+   "systolic_bp": 165,
+   "diastolic_bp": 112,
+   "endemicity": "high",
+   "fundal_height_cm": 19
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": 1.8,
+   "heterogeneity_z": 2.2,
+   "calcification_z": 0.5,
+   "lesion_z": 1.0
+  },
+  "quality": 0.3,
+  "probability": 0.9252558952619488,
+  "clinical_probability": 0.9252558952619488,
+  "image_used": false,
+  "category": "high",
+  "flags": [
+   "MALARIA_RDT_POSITIVE",
+   "SEVERE_ANAEMIA",
+   "SEVERE_HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 19,
+   "gravidity": 1,
+   "gestational_age_weeks": 22,
+   "hemoglobin_g_dl": 6.7,
+   "malaria_rdt": "positive",
+   "fever_last_7d": true,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "unknown",
+   "muac_cm": 21.4,
+   "systolic_bp": 165,
+   "diastolic_bp": 112,
+   "endemicity": "high",
+   "fundal_height_cm": 19
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": 1.8,
+   "heterogeneity_z": 2.2,
+   "calcification_z": 0.5,
+   "lesion_z": 1.0
+  },
+  "quality": 0.8,
+  "probability": 0.9876295852598377,
+  "clinical_probability": 0.9252558952619488,
+  "image_used": true,
+  "category": "high",
+  "flags": [
+   "MALARIA_RDT_POSITIVE",
+   "SEVERE_ANAEMIA",
+   "SEVERE_HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 19,
+   "gravidity": 1,
+   "gestational_age_weeks": 22,
+   "hemoglobin_g_dl": 6.7,
+   "malaria_rdt": "positive",
+   "fever_last_7d": true,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "unknown",
+   "muac_cm": 21.4,
+   "systolic_bp": 165,
+   "diastolic_bp": 112,
+   "endemicity": "high",
+   "fundal_height_cm": 19
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": -0.5,
+   "heterogeneity_z": 0.1,
+   "calcification_z": -1,
+   "lesion_z": 0.2
+  },
+  "quality": 0.3,
+  "probability": 0.9252558952619488,
+  "clinical_probability": 0.9252558952619488,
+  "image_used": false,
+  "category": "high",
+  "flags": [
+   "MALARIA_RDT_POSITIVE",
+   "SEVERE_ANAEMIA",
+   "SEVERE_HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 19,
+   "gravidity": 1,
+   "gestational_age_weeks": 22,
+   "hemoglobin_g_dl": 6.7,
+   "malaria_rdt": "positive",
+   "fever_last_7d": true,
+   "iptp_doses": 0,
+   "itn_use": false,
+   "hiv_status": "unknown",
+   "muac_cm": 21.4,
+   "systolic_bp": 165,
+   "diastolic_bp": 112,
+   "endemicity": "high",
+   "fundal_height_cm": 19
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": -0.5,
+   "heterogeneity_z": 0.1,
+   "calcification_z": -1,
+   "lesion_z": 0.2
+  },
+  "quality": 0.8,
+  "probability": 0.8932140608510197,
+  "clinical_probability": 0.9252558952619488,
+  "image_used": true,
+  "category": "high",
+  "flags": [
+   "MALARIA_RDT_POSITIVE",
+   "SEVERE_ANAEMIA",
+   "SEVERE_HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 34,
+   "gravidity": 4,
+   "gestational_age_weeks": 35,
+   "hemoglobin_g_dl": 11.4,
+   "malaria_rdt": "not_done",
+   "fever_last_7d": false,
+   "iptp_doses": 3,
+   "itn_use": true,
+   "hiv_status": "positive",
+   "muac_cm": 27.0,
+   "systolic_bp": 148,
+   "diastolic_bp": 94,
+   "endemicity": "low",
+   "fundal_height_cm": 34
+  },
+  "biomarkers": null,
+  "quality": 0.3,
+  "probability": 0.016463644763656287,
+  "clinical_probability": 0.016463644763656287,
+  "image_used": false,
+  "category": "low",
+  "flags": [
+   "HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 34,
+   "gravidity": 4,
+   "gestational_age_weeks": 35,
+   "hemoglobin_g_dl": 11.4,
+   "malaria_rdt": "not_done",
+   "fever_last_7d": false,
+   "iptp_doses": 3,
+   "itn_use": true,
+   "hiv_status": "positive",
+   "muac_cm": 27.0,
+   "systolic_bp": 148,
+   "diastolic_bp": 94,
+   "endemicity": "low",
+   "fundal_height_cm": 34
+  },
+  "biomarkers": null,
+  "quality": 0.8,
+  "probability": 0.016463644763656287,
+  "clinical_probability": 0.016463644763656287,
+  "image_used": false,
+  "category": "low",
+  "flags": [
+   "HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 34,
+   "gravidity": 4,
+   "gestational_age_weeks": 35,
+   "hemoglobin_g_dl": 11.4,
+   "malaria_rdt": "not_done",
+   "fever_last_7d": false,
+   "iptp_doses": 3,
+   "itn_use": true,
+   "hiv_status": "positive",
+   "muac_cm": 27.0,
+   "systolic_bp": 148,
+   "diastolic_bp": 94,
+   "endemicity": "low",
+   "fundal_height_cm": 34
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": 1.8,
+   "heterogeneity_z": 2.2,
+   "calcification_z": 0.5,
+   "lesion_z": 1.0
+  },
+  "quality": 0.3,
+  "probability": 0.016463644763656287,
+  "clinical_probability": 0.016463644763656287,
+  "image_used": false,
+  "category": "low",
+  "flags": [
+   "HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 34,
+   "gravidity": 4,
+   "gestational_age_weeks": 35,
+   "hemoglobin_g_dl": 11.4,
+   "malaria_rdt": "not_done",
+   "fever_last_7d": false,
+   "iptp_doses": 3,
+   "itn_use": true,
+   "hiv_status": "positive",
+   "muac_cm": 27.0,
+   "systolic_bp": 148,
+   "diastolic_bp": 94,
+   "endemicity": "low",
+   "fundal_height_cm": 34
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": 1.8,
+   "heterogeneity_z": 2.2,
+   "calcification_z": 0.5,
+   "lesion_z": 1.0
+  },
+  "quality": 0.8,
+  "probability": 0.09743985629988042,
+  "clinical_probability": 0.016463644763656287,
+  "image_used": true,
+  "category": "low",
+  "flags": [
+   "HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 34,
+   "gravidity": 4,
+   "gestational_age_weeks": 35,
+   "hemoglobin_g_dl": 11.4,
+   "malaria_rdt": "not_done",
+   "fever_last_7d": false,
+   "iptp_doses": 3,
+   "itn_use": true,
+   "hiv_status": "positive",
+   "muac_cm": 27.0,
+   "systolic_bp": 148,
+   "diastolic_bp": 94,
+   "endemicity": "low",
+   "fundal_height_cm": 34
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": -0.5,
+   "heterogeneity_z": 0.1,
+   "calcification_z": -1,
+   "lesion_z": 0.2
+  },
+  "quality": 0.3,
+  "probability": 0.016463644763656287,
+  "clinical_probability": 0.016463644763656287,
+  "image_used": false,
+  "category": "low",
+  "flags": [
+   "HYPERTENSION"
+  ]
+ },
+ {
+  "clinical": {
+   "maternal_age": 34,
+   "gravidity": 4,
+   "gestational_age_weeks": 35,
+   "hemoglobin_g_dl": 11.4,
+   "malaria_rdt": "not_done",
+   "fever_last_7d": false,
+   "iptp_doses": 3,
+   "itn_use": true,
+   "hiv_status": "positive",
+   "muac_cm": 27.0,
+   "systolic_bp": 148,
+   "diastolic_bp": 94,
+   "endemicity": "low",
+   "fundal_height_cm": 34
+  },
+  "biomarkers": {
+   "roi_found": true,
+   "thickness_z": -0.5,
+   "heterogeneity_z": 0.1,
+   "calcification_z": -1,
+   "lesion_z": 0.2
+  },
+  "quality": 0.8,
+  "probability": 0.011184266327439338,
+  "clinical_probability": 0.016463644763656287,
+  "image_used": true,
+  "category": "low",
+  "flags": [
+   "HYPERTENSION"
+  ]
+ }
+]

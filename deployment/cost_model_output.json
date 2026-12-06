@@ -1,0 +1,256 @@
+{
+ "prices": {
+  "aws_fargate_vcpu_h": {
+   "usd": 0.04048,
+   "src": "aws.amazon.com/fargate/pricing ($0.000011244 per vCPU-second, Linux/x86)",
+   "checked": "2026-12-06",
+   "verified": true
+  },
+  "aws_fargate_gb_h": {
+   "usd": 0.004446,
+   "src": "aws.amazon.com/fargate/pricing ($0.000001235 per GB-second)",
+   "checked": "2026-12-06",
+   "verified": true
+  },
+  "aws_rds_t4g_small_h": {
+   "usd": 0.032,
+   "src": "RDS PostgreSQL db.t4g.small Single-AZ on-demand (third-party price tracker, matches AWS list)",
+   "checked": "2026-12-06",
+   "verified": true
+  },
+  "aws_rds_t4g_medium_h": {
+   "usd": 0.065,
+   "src": "planning value: ~2x t4g.small",
+   "checked": "2026-12-06",
+   "verified": false
+  },
+  "aws_rds_storage_gb": {
+   "usd": 0.115,
+   "src": "planning value for gp3/gp2 storage",
+   "checked": "2026-12-06",
+   "verified": false
+  },
+  "aws_s3_gb": {
+   "usd": 0.023,
+   "src": "S3 Standard first 50 TB, us-east-1",
+   "checked": "2026-12-06",
+   "verified": true
+  },
+  "aws_s3_glacier_ir_gb": {
+   "usd": 0.004,
+   "src": "planning value for Glacier Instant Retrieval",
+   "checked": "2026-12-06",
+   "verified": false
+  },
+  "aws_alb": {
+   "usd": 22.0,
+   "src": "planning value: ALB base + low LCU",
+   "checked": "2026-12-06",
+   "verified": false
+  },
+  "aws_egress_gb": {
+   "usd": 0.09,
+   "src": "internet egress first tier (planning value)",
+   "checked": "2026-12-06",
+   "verified": false
+  },
+  "az_pg_b1ms_month": {
+   "usd": 12.0,
+   "src": "Azure PostgreSQL Flexible B1ms, cheapest US region (third-party tracker); ~16 in southafricanorth",
+   "checked": "2026-12-06",
+   "verified": true
+  },
+  "az_pg_b2s_month": {
+   "usd": 50.0,
+   "src": "planning value",
+   "checked": "2026-12-06",
+   "verified": false
+  },
+  "az_blob_hot_lrs_gb": {
+   "usd": 0.0184,
+   "src": "Blob Hot LRS first 50 TB (West US 2, published guide)",
+   "checked": "2026-12-06",
+   "verified": true
+  },
+  "az_container_vcpu_h": {
+   "usd": 0.0864,
+   "src": "planning value: Container Apps dedicated vCPU-hour - CONFIRM",
+   "checked": "2026-12-06",
+   "verified": false
+  },
+  "az_container_gb_h": {
+   "usd": 0.0108,
+   "src": "planning value: Container Apps GiB-hour - CONFIRM",
+   "checked": "2026-12-06",
+   "verified": false
+  },
+  "az_appgw": {
+   "usd": 25.0,
+   "src": "planning value: Front Door/App Gateway basic",
+   "checked": "2026-12-06",
+   "verified": false
+  }
+ },
+ "results": [
+  {
+   "scenario": {
+    "name": "Pilot (MAMA-PILOT-01, 2 sub-counties)",
+    "mothers_per_year": 60,
+    "visits_per_mother": 4.0,
+    "images_per_visit": 3.0,
+    "mb_per_image": 0.35,
+    "retention_years": 5.0,
+    "api_tasks": 1,
+    "api_vcpu": 0.5,
+    "api_gb": 1,
+    "db_tier": "small",
+    "region_uplift": 1.15
+   },
+   "storage_hot_gb": 0.2,
+   "storage_archive_gb": 1.0,
+   "peak_inferences_per_s": 0.0001,
+   "aws": {
+    "compute": 31.09,
+    "database": 29.51,
+    "object_storage": 0.01,
+    "load_balancer": 25.3,
+    "egress": 0.0
+   },
+   "aws_total": 85.91,
+   "azure": {
+    "compute": 68.0,
+    "database": 16.45,
+    "object_storage": 0.01,
+    "gateway": 28.75
+   },
+   "azure_total": 113.21,
+   "on_prem": {
+    "hardware_amortised": 165.42,
+    "power": 50.4,
+    "connectivity": 80,
+    "operations": 300
+   },
+   "on_prem_total": 595.82
+  },
+  {
+   "scenario": {
+    "name": "Diagnostic cohort (MAMA-DX-02)",
+    "mothers_per_year": 600,
+    "visits_per_mother": 4.0,
+    "images_per_visit": 3.0,
+    "mb_per_image": 0.35,
+    "retention_years": 5.0,
+    "api_tasks": 2,
+    "api_vcpu": 0.5,
+    "api_gb": 1.0,
+    "db_tier": "small",
+    "region_uplift": 1.15
+   },
+   "storage_hot_gb": 2.5,
+   "storage_archive_gb": 9.8,
+   "peak_inferences_per_s": 0.0011,
+   "aws": {
+    "compute": 51.81,
+    "database": 29.51,
+    "object_storage": 0.11,
+    "load_balancer": 25.3,
+    "egress": 0.04
+   },
+   "aws_total": 106.77,
+   "azure": {
+    "compute": 113.33,
+    "database": 16.45,
+    "object_storage": 0.09,
+    "gateway": 28.75
+   },
+   "azure_total": 158.62,
+   "on_prem": {
+    "hardware_amortised": 165.42,
+    "power": 50.4,
+    "connectivity": 80,
+    "operations": 300
+   },
+   "on_prem_total": 595.82
+  },
+  {
+   "scenario": {
+    "name": "County roll-out (1 lake-endemic county)",
+    "mothers_per_year": 40000,
+    "visits_per_mother": 4.0,
+    "images_per_visit": 3.0,
+    "mb_per_image": 0.35,
+    "retention_years": 5.0,
+    "api_tasks": 2,
+    "api_vcpu": 1,
+    "api_gb": 2,
+    "db_tier": "small",
+    "region_uplift": 1.15
+   },
+   "storage_hot_gb": 164.1,
+   "storage_archive_gb": 656.2,
+   "peak_inferences_per_s": 0.0761,
+   "aws": {
+    "compute": 93.26,
+    "database": 29.51,
+    "object_storage": 7.36,
+    "load_balancer": 25.3,
+    "egress": 2.7
+   },
+   "aws_total": 158.13,
+   "azure": {
+    "compute": 204.0,
+    "database": 16.45,
+    "object_storage": 6.25,
+    "gateway": 28.75
+   },
+   "azure_total": 255.45,
+   "on_prem": {
+    "hardware_amortised": 165.42,
+    "power": 50.4,
+    "connectivity": 80,
+    "operations": 300
+   },
+   "on_prem_total": 595.82
+  },
+  {
+   "scenario": {
+    "name": "Regional (8 lake-endemic counties)",
+    "mothers_per_year": 300000,
+    "visits_per_mother": 4.0,
+    "images_per_visit": 3.0,
+    "mb_per_image": 0.35,
+    "retention_years": 5.0,
+    "api_tasks": 4,
+    "api_vcpu": 1,
+    "api_gb": 2,
+    "db_tier": "medium",
+    "region_uplift": 1.15
+   },
+   "storage_hot_gb": 1230.5,
+   "storage_archive_gb": 4921.9,
+   "peak_inferences_per_s": 0.5708,
+   "aws": {
+    "compute": 176.15,
+    "database": 57.21,
+    "object_storage": 55.19,
+    "load_balancer": 25.3,
+    "egress": 20.21
+   },
+   "aws_total": 334.06,
+   "azure": {
+    "compute": 385.33,
+    "database": 60.14,
+    "object_storage": 46.87,
+    "gateway": 28.75
+   },
+   "azure_total": 521.09,
+   "on_prem": {
+    "hardware_amortised": 347.08,
+    "power": 129.6,
+    "connectivity": 80,
+    "operations": 1200
+   },
+   "on_prem_total": 1756.68
+  }
+ ]
+}

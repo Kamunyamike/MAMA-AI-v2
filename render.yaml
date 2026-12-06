@@ -1,0 +1,27 @@
+# Optional: the FastAPI backend on Render (Docker), for use with the Vercel-hosted web app.
+# Render dashboard → New → Blueprint → this repo. Then set CORS_ORIGINS to your Vercel URL.
+databases:
+  - name: mama-ai-db
+    plan: basic-256mb
+    databaseName: mama_ai
+    user: mama
+services:
+  - type: web
+    name: mama-ai-api
+    runtime: docker
+    dockerfilePath: backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase: {name: mama-ai-db, property: connectionString}
+      - key: STORAGE_BACKEND
+        value: local
+      - key: SEED_DEMO_DATA
+        value: "true"
+      - key: CORS_ORIGINS
+        sync: false

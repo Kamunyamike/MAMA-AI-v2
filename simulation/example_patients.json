@@ -1,0 +1,71 @@
+{
+  "note": "Fictional example patients used by the web demo",
+  "patients": [
+    {
+      "name": "Akinyi O. (example)",
+      "story": "First pregnancy, no IPTp yet, positive RDT",
+      "phenotype": {
+        "thickness_mm": 42.0,
+        "heterogeneity": 0.7,
+        "calcification_density": 1.2,
+        "lesion_burden": 0.12,
+        "seed": 201.0
+      }
+    },
+    {
+      "name": "Mary W. (example)",
+      "story": "Multigravida, protected (IPTp x2, ITN)",
+      "phenotype": {
+        "thickness_mm": 26.0,
+        "heterogeneity": 0.25,
+        "calcification_density": 0.2,
+        "lesion_burden": 0.015,
+        "seed": 202.0
+      }
+    },
+    {
+      "name": "Faith A. (example)",
+      "story": "HIV-positive, recent fever, RDT negative",
+      "phenotype": {
+        "thickness_mm": 38.0,
+        "heterogeneity": 0.55,
+        "calcification_density": 0.8,
+        "lesion_burden": 0.08,
+        "seed": 203.0
+      }
+    },
+    {
+      "name": "Grace N. (example)",
+      "story": "Raised blood pressure, otherwise low malaria risk",
+      "phenotype": {
+        "thickness_mm": 34.0,
+        "heterogeneity": 0.34,
+        "calcification_density": 0.6,
+        "lesion_burden": 0.02,
+        "seed": 204.0
+      }
+    },
+    {
+      "name": "Beatrice K. (example)",
+      "story": "Severe anaemia, febrile, positive RDT",
+      "phenotype": {
+        "thickness_mm": 33.0,
+        "heterogeneity": 0.75,
+        "calcification_density": 1.0,
+        "lesion_burden": 0.15,
+        "seed": 205.0
+      }
+    },
+    {
+      "name": "Joy M. (example)",
+      "story": "Routine visit, low risk",
+      "phenotype": {
+        "thickness_mm": 20.0,
+        "heterogeneity": 0.22,
+        "calcification_density": 0.1,
+        "lesion_burden": 0.01,
+        "seed": 206.0
+      }
+    }
+  ]
+}

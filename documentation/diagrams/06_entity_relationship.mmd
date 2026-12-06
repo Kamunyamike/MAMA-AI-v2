@@ -1,0 +1,12 @@
+erDiagram
+  FACILITY ||--o{ USER : employs
+  FACILITY ||--o{ PATIENT : registers
+  PATIENT ||--o{ VISIT : has
+  VISIT ||--o{ SCAN : captures
+  VISIT ||--o{ ANALYSIS : produces
+  SCAN |o--o{ ANALYSIS : "input to"
+  PATIENT ||--o{ REFERRAL : receives
+  ANALYSIS |o--o{ REFERRAL : triggers
+  FACILITY ||--o{ REFERRAL : "destination of"
+  USER ||--o{ AUDIT_LOG : generates
+  MODEL_VERSION ||--o{ ANALYSIS : "version used"
